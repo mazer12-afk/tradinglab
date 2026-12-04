@@ -1,22 +1,22 @@
 {
  "started": "2026-11-08",
  "minimum_end": "2026-12-06",
- "through": "2026-12-01",
- "updated": "2026-12-02 22:54:55.334462+00:00",
+ "through": "2026-12-03",
+ "updated": "2026-12-04 02:11:30.727910+00:00",
  "rules": {
   "R2": {
-   "days": 24,
-   "return": -5.8e-05,
-   "annualised": -0.0009,
-   "funding": 0.000384,
-   "basis": -1e-05,
-   "costs": -0.000432,
+   "days": 26,
+   "return": -8.6e-05,
+   "annualised": -0.0012,
+   "funding": 0.000393,
+   "basis": -1.7e-05,
+   "costs": -0.000461,
    "worst_drawdown": -0.00017,
    "holding": {
     "XRPUSDT": 0.25
    },
    "archive_check": {
-    "price_days": 24,
+    "price_days": 25,
     "max_price_return_diff": 0.0,
     "funding_days": 22,
     "max_funding_diff": 0.0,
@@ -26,19 +26,19 @@
    }
   },
   "R3": {
-   "days": 24,
-   "return": 0.000107,
-   "annualised": 0.0016,
-   "funding": 0.00179,
-   "basis": -8e-06,
-   "costs": -0.001674,
+   "days": 26,
+   "return": 0.000189,
+   "annualised": 0.0027,
+   "funding": 0.001989,
+   "basis": -4.3e-05,
+   "costs": -0.001756,
    "worst_drawdown": -0.000162,
    "holding": {
     "BTCUSDT": 0.5,
     "ETHUSDT": 0.5
    },
    "archive_check": {
-    "price_days": 24,
+    "price_days": 25,
     "max_price_return_diff": 0.0,
     "funding_days": 22,
     "max_funding_diff": 0.0,
@@ -48,13 +48,13 @@
    }
   },
   "R4": {
-   "days": 24,
-   "return": -0.000695,
-   "annualised": -0.0105,
-   "funding": 0.002069,
-   "basis": 0.000313,
-   "costs": -0.003075,
-   "worst_drawdown": -0.000481,
+   "days": 26,
+   "return": -0.001087,
+   "annualised": -0.0152,
+   "funding": 0.00205,
+   "basis": 0.000287,
+   "costs": -0.003423,
+   "worst_drawdown": -0.000626,
    "holding": {
     "XRPUSDT": 0.043,
     "NEARUSDT": 0.043,
@@ -66,10 +66,10 @@
     "ASTERUSDT": 0.043,
     "XPLUSDT": 0.043,
     "ZROUSDT": 0.043,
+    "AEROUSDT": 0.043,
     "STRKUSDT": 0.043,
     "BEAMXUSDT": 0.043,
     "ETHFIUSDT": 0.043,
-    "ACTUSDT": 0.043,
     "MAGICUSDT": 0.043,
     "RENDERUSDT": 0.043,
     "WIFUSDT": 0.043,
@@ -81,7 +81,7 @@
     "JTOUSDT": 0.043
    },
    "archive_check": {
-    "price_days": 24,
+    "price_days": 25,
     "max_price_return_diff": 0.0,
     "funding_days": 22,
     "max_funding_diff": 0.0,
