@@ -1,14 +1,14 @@
 {
  "started": "2026-11-08",
  "minimum_end": "2026-12-06",
- "through": "2026-12-04",
- "updated": "2026-12-05 09:21:30.102648+00:00",
+ "through": "2026-12-05",
+ "updated": "2026-12-06 09:04:08.165769+00:00",
  "rules": {
   "R2": {
-   "days": 27,
-   "return": -8.7e-05,
-   "annualised": -0.0012,
-   "funding": 0.000399,
+   "days": 28,
+   "return": -7.2e-05,
+   "annualised": -0.0009,
+   "funding": 0.000415,
    "basis": 1.3e-05,
    "costs": -0.0005,
    "worst_drawdown": -0.00017,
@@ -16,7 +16,7 @@
     "XRPUSDT": 0.25
    },
    "archive_check": {
-    "price_days": 26,
+    "price_days": 28,
     "max_price_return_diff": 0.0,
     "funding_days": 22,
     "max_funding_diff": 0.0,
@@ -26,19 +26,19 @@
    }
   },
   "R3": {
-   "days": 27,
-   "return": 0.000151,
-   "annualised": 0.002,
-   "funding": 0.002082,
-   "basis": -2.5e-05,
-   "costs": -0.001905,
+   "days": 28,
+   "return": 0.00017,
+   "annualised": 0.0022,
+   "funding": 0.002111,
+   "basis": 3e-05,
+   "costs": -0.00197,
    "worst_drawdown": -0.000162,
    "holding": {
     "BTCUSDT": 0.5,
     "ETHUSDT": 0.5
    },
    "archive_check": {
-    "price_days": 26,
+    "price_days": 28,
     "max_price_return_diff": 0.0,
     "funding_days": 22,
     "max_funding_diff": 0.0,
@@ -48,12 +48,12 @@
    }
   },
   "R4": {
-   "days": 27,
-   "return": -0.001545,
-   "annualised": -0.0207,
-   "funding": 0.002141,
-   "basis": 0.00013,
-   "costs": -0.003815,
+   "days": 28,
+   "return": -0.001477,
+   "annualised": -0.0191,
+   "funding": 0.002202,
+   "basis": 0.0002,
+   "costs": -0.00388,
    "worst_drawdown": -0.001084,
    "holding": {
     "XRPUSDT": 0.048,
@@ -79,7 +79,7 @@
     "JTOUSDT": 0.048
    },
    "archive_check": {
-    "price_days": 26,
+    "price_days": 28,
     "max_price_return_diff": 0.0,
     "funding_days": 22,
     "max_funding_diff": 0.0,
