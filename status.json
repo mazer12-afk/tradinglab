@@ -3,15 +3,15 @@
  "spec": "config/daytrade2_candidate.json",
  "arms_spec": "config/daytrade_forward_arms.json",
  "start": "2026-10-29",
- "through": "2026-12-14",
- "days": 47,
+ "through": "2026-12-15",
+ "days": 48,
  "note": "annualised figures mean little until there are months of data",
  "arms": {
   "frozen": {
    "trades": 42,
-   "trades_per_day": 0.893617,
-   "ann_return": -0.499767,
-   "sharpe": -3.111475,
+   "trades_per_day": 0.875,
+   "ann_return": -0.492496,
+   "sharpe": -3.078721,
    "max_dd": -0.094308,
    "win_rate": 0.380952,
    "gross_bp": -94.167333,
@@ -22,18 +22,18 @@
    "total_return": -0.085332
   },
   "theta45_hold120": {
-   "trades": 72,
-   "trades_per_day": 1.531915,
-   "ann_return": -0.312688,
-   "sharpe": -1.668162,
+   "trades": 74,
+   "trades_per_day": 1.541667,
+   "ann_return": -0.29655,
+   "sharpe": -1.576072,
    "max_dd": -0.072932,
-   "win_rate": 0.472222,
-   "gross_bp": -21.691871,
-   "net_bp": -31.691871,
+   "win_rate": 0.486486,
+   "gross_bp": -19.465883,
+   "net_bp": -29.465883,
    "cost_bp": 10.0,
    "maker_entry_share": 0.0,
    "avg_hold_min": 120.0,
-   "total_return": -0.047136
+   "total_return": -0.045205
   }
  }
 }
