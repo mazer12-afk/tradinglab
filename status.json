@@ -1,16 +1,16 @@
 {
  "started": "2026-11-08",
  "minimum_end": "2026-12-06",
- "through": "2026-12-15",
- "updated": "2026-12-16 12:38:43.674563+00:00",
+ "through": "2026-12-16",
+ "updated": "2026-12-17 07:29:38.808417+00:00",
  "rules": {
   "R2": {
-   "days": 38,
-   "return": -0.000183,
-   "annualised": -0.0018,
-   "funding": 0.000393,
-   "basis": -1.3e-05,
-   "costs": -0.000564,
+   "days": 39,
+   "return": -0.000162,
+   "annualised": -0.0015,
+   "funding": 0.000394,
+   "basis": 1e-05,
+   "costs": -0.000567,
    "worst_drawdown": -0.00017,
    "holding": {
     "XRPUSDT": 0.25
@@ -26,12 +26,12 @@
    }
   },
   "R3": {
-   "days": 38,
-   "return": 3.4e-05,
-   "annualised": 0.0003,
-   "funding": 0.002326,
-   "basis": 1.1e-05,
-   "costs": -0.002303,
+   "days": 39,
+   "return": 6.3e-05,
+   "annualised": 0.0006,
+   "funding": 0.002422,
+   "basis": -4.3e-05,
+   "costs": -0.002315,
    "worst_drawdown": -0.000393,
    "holding": {
     "BTCUSDT": 0.5,
@@ -48,12 +48,12 @@
    }
   },
   "R4": {
-   "days": 38,
-   "return": -0.01012,
-   "annualised": -0.0931,
-   "funding": 0.003359,
-   "basis": -0.008564,
-   "costs": -0.004944,
+   "days": 39,
+   "return": -0.003995,
+   "annualised": -0.0368,
+   "funding": 0.003652,
+   "basis": -0.002621,
+   "costs": -0.004992,
    "worst_drawdown": -0.009663,
    "holding": {
     "XRPUSDT": 0.048,
