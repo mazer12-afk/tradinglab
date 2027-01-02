@@ -1,22 +1,22 @@
 {
  "started": "2026-11-08",
  "minimum_end": "2026-12-06",
- "through": "2026-12-31",
- "updated": "2027-01-01 08:38:14.547224+00:00",
+ "through": "2027-01-01",
+ "updated": "2027-01-02 07:59:02.011079+00:00",
  "rules": {
   "R2": {
-   "days": 54,
-   "return": 0.000236,
+   "days": 55,
+   "return": 0.000239,
    "annualised": 0.0016,
-   "funding": 0.000895,
-   "basis": 5e-06,
-   "costs": -0.000664,
+   "funding": 0.0009,
+   "basis": 6e-06,
+   "costs": -0.000668,
    "worst_drawdown": -0.00017,
    "holding": {
     "XRPUSDT": 0.25
    },
    "archive_check": {
-    "price_days": 54,
+    "price_days": 55,
     "max_price_return_diff": 0.0,
     "funding_days": 53,
     "max_funding_diff": 0.0,
@@ -26,19 +26,19 @@
    }
   },
   "R3": {
-   "days": 54,
-   "return": 0.001351,
-   "annualised": 0.0092,
-   "funding": 0.004118,
-   "basis": -5.3e-05,
-   "costs": -0.002715,
+   "days": 55,
+   "return": 0.001433,
+   "annualised": 0.0095,
+   "funding": 0.00414,
+   "basis": 4.7e-05,
+   "costs": -0.002755,
    "worst_drawdown": -0.000393,
    "holding": {
     "BTCUSDT": 0.5,
     "ETHUSDT": 0.5
    },
    "archive_check": {
-    "price_days": 54,
+    "price_days": 55,
     "max_price_return_diff": 0.0,
     "funding_days": 53,
     "max_funding_diff": 0.0,
@@ -48,12 +48,12 @@
    }
   },
   "R4": {
-   "days": 54,
-   "return": -0.020884,
-   "annualised": -0.1329,
-   "funding": 0.006066,
-   "basis": -0.020445,
-   "costs": -0.006599,
+   "days": 55,
+   "return": -0.020584,
+   "annualised": -0.1289,
+   "funding": 0.006236,
+   "basis": -0.02027,
+   "costs": -0.006638,
    "worst_drawdown": -0.021431,
    "holding": {
     "XRPUSDT": 0.038,
@@ -84,13 +84,13 @@
     "JTOUSDT": 0.038
    },
    "archive_check": {
-    "price_days": 54,
+    "price_days": 55,
     "max_price_return_diff": 0.0,
-    "funding_days": 22,
+    "funding_days": 36,
     "max_funding_diff": 0.0,
     "max_daily_net_diff": 0.0,
     "max_weight_diff": 0.0,
-    "archive_funding_through": "2026-11-30 16:00:00+00:00"
+    "archive_funding_through": "2026-12-14 08:00:00+00:00"
    }
   }
  }
